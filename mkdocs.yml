@@ -1,0 +1,6 @@
+site_name: QuickHey Technologies Hyderabad
+site_description: Web design and SEO notes from QuickHey Technologies, Hyderabad
+nav:
+  - Home: index.md
+  - White-label agency web production: white-label-agency-web-production.md
+theme: mkdocs
