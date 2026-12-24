@@ -1,0 +1,33 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "QuickHey Technologies Docs",
+  "colors": {
+    "primary": "#5b3fd6"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Overview",
+        "pages": [
+          "index"
+        ]
+      },
+      {
+        "group": "Guides",
+        "pages": [
+          "hyderabad-web-design-foundations",
+          "website-development-stack-guide",
+          "ecommerce-store-launch-playbook",
+          "seo-audit-checklist",
+          "local-seo-citation-guide",
+          "white-label-web-design-partner-docs",
+          "white-label-seo-delivery-guide",
+          "website-pricing-and-packages",
+          "aeo-geo-readiness-guide",
+          "website-maintenance-and-security"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "QuickHey Technologies Docs",
+  "logo": {
+    "light": "/logo.svg",
+    "dark": "/logo.svg"
+  },
+  "favicon": "/favicon.svg",
+  "colors": {
+    "primary": "#5b3fd6"
+  },
+  "navigation": [
+    {
+      "group": "Overview",
+      "pages": [
+        "index"
+      ]
+    },
+    {
+      "group": "Guides",
+      "pages": [
+        "hyderabad-web-design-foundations",
+        "website-development-stack-guide",
+        "ecommerce-store-launch-playbook",
+        "seo-audit-checklist",
+        "local-seo-citation-guide",
+        "white-label-web-design-partner-docs",
+        "white-label-seo-delivery-guide",
+        "website-pricing-and-packages",
+        "aeo-geo-readiness-guide",
+        "website-maintenance-and-security"
+      ]
+    }
+  ]
+}
